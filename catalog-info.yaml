@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: legacy-billing-svc
+  description: Seeded component for asset inventory testing
+  annotations:
+    github.com/project-slug: TestMote/legacy-billing-svc
+  tags:
+    - npm
+    - tier-3
+spec:
+  type: service
+  lifecycle: deprecated
+  owner: payments
+  system: testmote-platform
